@@ -1,0 +1,12 @@
+# report-generator
+
+Capability: report-generation
+Requirement spec: tasks/examples/scheduling.md
+
+## Goal
+
+Build the report generator component for active usage.
+
+## Acceptance
+
+Follow the cited requirement spec and provide every artefact it lists.
